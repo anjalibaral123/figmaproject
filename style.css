@@ -1,0 +1,190 @@
+
+/* Main body styling */
+body {
+    color: #182cdd;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Left side introduction */
+.intro {
+    position: absolute;
+    left: 80px;
+    top: 35px;
+}
+
+/* Artwork section */
+.art {
+    position: absolute;
+    left: 82px;
+    top: 140px;
+}
+
+/* Welcome message */
+.welcome {
+    position: absolute;
+    left: 82px;
+    top: 250px;
+    color: gray;
+}
+
+.email-section {
+    position: absolute;
+    left: 87px;
+    top: 340px;
+    color: #9234c8;
+}
+
+/* Login input box */
+.log {
+    position: absolute;
+    left: 82px;
+    top: 375px;
+    width: 500px;
+    height: 75px;
+    padding-left: 30px;
+    padding-top: 10px;
+    color: blue;
+    border: 1px solid rgb(232, 222, 222);
+    border-left: 4px solid #1e32e4;
+}
+
+/* Password input box */
+.password {
+    position: absolute;
+    left: 82px;
+    top: 481px;
+    width: 503px;
+    height: 75px;
+    padding-left: 30px;
+    padding-top: 10px;
+    color: blue;
+    border: 1px solid blue;
+}
+
+/* Password text styling */
+.pass {
+    width: 90%;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #3d4ff5;
+}
+
+/* Remember me and forgot password */
+.last {
+    position: absolute;
+    left: 117px;
+    top: 590px;
+    color: gray;
+}
+
+.forgot {
+    position: absolute;
+    left: 490px;
+    top: 590px;
+    color: gray;
+}
+
+/* Login and signup buttons */
+.login-button {
+    position: absolute;
+    width: 130px;
+    height: 55px;
+    left: 87px;
+    top: 645px;
+    color: white;
+    background-color: #3d4ff5;
+    border: 1px solid #3d4ff5;
+}
+
+.signup {
+    position: absolute;
+    width: 130px;
+    height: 55px;
+    left: 250px;
+    top: 645px;
+    color: #3d4ff5;
+    background-color: white;
+    border: 1px solid #3d4ff5;
+}
+
+/* Social media login section */
+.login {
+    position: absolute;
+    left: 87px;
+    top: 740px;
+    color: gray;
+}
+
+.facebook {
+    position: absolute;
+    left: 270px;
+    top: 740px;
+}
+
+.linkedin {
+    position: absolute;
+    left: 420px;
+    top: 740px;
+}
+
+.google {
+    position: absolute;
+    left: 555px;
+    top: 740px;
+}
+
+/* Right side background */
+.rightside {
+    position: absolute;
+    left: 660px;
+    right: 0;
+    top: 0;
+    height: 800px;
+    background-color: lightgray;
+}
+
+/* Navigation menu */
+.home {
+    position: absolute;
+    top: 80px;
+    color: gray;
+    font-size: 20px;
+    left: 130px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #3d4ff5;
+}
+
+.about-us {
+    position: absolute;
+    top: 80px;
+    color: gray;
+    font-size: 20px;
+    left: 250px;
+}
+
+.blog {
+    position: absolute;
+    top: 80px;
+    color: gray;
+    font-size: 20px;
+    left: 390px;
+}
+
+.pricing {
+    position: absolute;
+    top: 80px;
+    color: gray;
+    font-size: 20px;
+    left: 490px;
+}
+
+/* Cycle image */
+.cycle {
+    position: absolute;
+    left: 120px;
+    top: 170px;
+    width: 490px;
+}
